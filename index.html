@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jung Seungwoo | Personal Homepage</title>
+  <meta name="description" content="성균관대학교 소프트웨어학과 정승우의 개인 홈페이지입니다." />
+  <meta property="og:title" content="Jung Seungwoo | Personal Homepage" />
+  <meta property="og:description" content="Software & Information Security | SKKU" />
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #9da7b3;
+      --accent: #58a6ff;
+      --tag-bg: #1f2937;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background-color: var(--bg);
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin-top: 0;
+      margin-bottom: 14px;
+      font-size: 1.25rem;
+      color: var(--text);
+      border-left: 3px solid var(--accent);
+      padding-left: 10px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    li:last-child {
+      margin-bottom: 0;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .tag {
+      background-color: var(--tag-bg);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>정승우 (Jung Seungwoo)</h1>
+    <p class="subtitle">성균관대학교 소프트웨어학과 · Information Security Enthusiast</p>
+    <nav aria-label="Primary Navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        안녕하세요! 성균관대학교 소프트웨어학과에 재학 중인 정승우입니다.
+        시스템과 웹 서비스가 안전하게 동작하는 원리에 깊은 관심을 가지고 있으며,
+        취약점 분석과 안전한 소프트웨어 설계 역량을 키우기 위해 꾸준히 공부하고 있습니다.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>
+          <strong>성균관대학교 (Sungkyunkwan University)</strong><br />
+          <span class="muted">소프트웨어학과 (Department of Software) · 2023 – 현재</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="interests">
+      <h2>Projects &amp; Interests</h2>
+      <ul>
+        <li>
+          <strong>Web Security &amp; OWASP Top 10</strong><br />
+          <span class="muted">SQL Injection, XSS, CSRF 등 주요 웹 취약점의 발생 원리와 방어 기법 학습</span>
+        </li>
+        <li>
+          <strong>System &amp; Network Security</strong><br />
+          <span class="muted">리눅스 환경에서의 프로세스·메모리 구조 이해 및 네트워크 패킷 분석</span>
+        </li>
+        <li>
+          <strong>CTF &amp; Wargames</strong><br />
+          <span class="muted">온라인 워게임 및 보안 문제 풀이를 통한 실전 문제 해결 능력 향상</span>
+        </li>
+      </ul>
+      <div class="tags">
+        <span class="tag">Information Security</span>
+        <span class="tag">Web Security</span>
+        <span class="tag">System Security</span>
+        <span class="tag">Linux</span>
+        <span class="tag">Python / C</span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li>Email: <a href="mailto:seungwoo5815@gmail.com">seungwoo5815@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/seungwoo5815" target="_blank" rel="noopener noreferrer">github.com/seungwoo5815</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Jung Seungwoo
+  </footer>
+</body>
+</html>
